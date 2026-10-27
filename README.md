@@ -22,7 +22,9 @@ I’m a programmer in training at [42 Network](https://www.42urduliz.com/) 💻,
 ![Algorithms](https://img.shields.io/badge/Algorithms-222222?style=for-the-badge)
 ![Optimization](https://img.shields.io/badge/Optimization-0A66C2?style=for-the-badge)
 
-MSc in Mathematical Engineering and Computing (UNIR): regression, classification, SVM and dimensionality reduction with Python (pandas, scikit-learn).
+MSc in Mathematical Engineering and Computing (UNIR):
+
+regression, classification, SVM and dimensionality reduction with Python (pandas, scikit-learn).
 
 ### 🏭 Engineering
 ![Siemens NX](https://img.shields.io/badge/Siemens%20NX-009999?style=for-the-badge)
