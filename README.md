@@ -17,14 +17,20 @@ I’m a programmer in training at [42 Network](https://www.42urduliz.com/) 💻,
 ![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-### 🧠 Data Analysis
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge)
-![Algorithms](https://img.shields.io/badge/Algorithms-222222?style=for-the-badge)
-![Optimization](https://img.shields.io/badge/Optimization-0A66C2?style=for-the-badge)
+### 🧠 Data Analysis & Machine Learning
 
-MSc in Mathematical Engineering and Computing (UNIR):
+**Master's degree in Mathematical Engineering and Computing** · UNIR
 
-regression, classification, SVM and dimensionality reduction with Python (pandas, scikit-learn).
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+- 📈 Regression: linear, stepwise, Ridge, LASSO, Elastic Net
+- 🌳 Classification: decision trees, Random Forest, Gradient Boosting, SVM
+- 🔬 Dimensionality reduction & feature selection: Kernel PCA, Kernel FDA
+- 🏭 Master's thesis: fault detection in semiconductor manufacturing data
 
 ### 🏭 Engineering
 ![Siemens NX](https://img.shields.io/badge/Siemens%20NX-009999?style=for-the-badge)
