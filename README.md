@@ -33,7 +33,7 @@ I’m a programmer in training at [42 Network](https://www.42urduliz.com/) 💻,
 - 🏭 Master's thesis: fault detection in semiconductor manufacturing data
 
 ### 🏭 Engineering
-![Siemens NX](https://img.shields.io/badge/Siemens%20NX-009999?style=for-the-badge)
+![SolidWorks](https://img.shields.io/badge/Siemens%20NX-009999?style=for-the-badge)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
 
