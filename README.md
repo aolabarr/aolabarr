@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Aritz Olabarriaga
 
-I’m a programmer in training at [42 Network](https://www.42urduliz.com/) 💻, focused on systems-level and software development in C and C++, along with algorithms and data structures. Additionally, I have knowledge of Python using for data analysis and I come from a background in mechanical engineering and mathematics 🎓, which allows me to approach problems from a practical and analytical perspective. I’m particularly interested in Machine Learning 📊 and how it can be applied to real-world contexts. I also currently work as a vocational training teacher in Mechanical Manufacturing.
+I’m a programmer in training at [42 Network](https://www.42urduliz.com/) 💻, focused on systems-level and software development in C and C++, along with algorithms and data structures. Additionally, I use Python for data analysis and machine learning, and I come from a background in mechanical engineering and mathematics 🎓, which allows me to approach problems from a practical and analytical perspective. I’m particularly interested in Machine Learning 📊 and how it can be applied to real-world contexts. I also currently work as a vocational training teacher in Mechanical Manufacturing.
 
 ## 👋 Kaixo, Aritz Olabarriaga naiz
 
