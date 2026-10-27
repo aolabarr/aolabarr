@@ -21,6 +21,7 @@ I’m a programmer in training at [42 Network](https://www.42urduliz.com/) 💻,
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge)
 ![Algorithms](https://img.shields.io/badge/Algorithms-222222?style=for-the-badge)
 ![Optimization](https://img.shields.io/badge/Optimization-0A66C2?style=for-the-badge)
+
 MSc in Mathematical Engineering and Computing (UNIR): regression, classification, SVM and dimensionality reduction with Python (pandas, scikit-learn).
 
 ### 🏭 Engineering
