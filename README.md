@@ -1,10 +1,10 @@
 # 👋 Hi, I'm Aritz Olabarriaga
 
-I’m a programmer in training at [42 Network](https://www.42urduliz.com/) 💻, focused on systems-level and software development in C and C++, along with algorithms and data structures. Additionally, I use Python for data analysis and machine learning, and I come from a background in mechanical engineering and mathematics 🎓, which allows me to approach problems from a practical and analytical perspective. I’m particularly interested in Machine Learning 📊 and how it can be applied to real-world contexts. I also currently work as a vocational training teacher in Mechanical Manufacturing.
+I’m a programmer in training at [42 Network](https://www.42urduliz.com/) 💻, focused on systems-level and software development in C and C++, along with algorithms and data structures. Additionally, I use Python for data analysis and machine learning, and MATLAB for numerical methods and scientific computing, and I come from a background in mechanical engineering and mathematics 🎓, which allows me to approach problems from a practical and analytical perspective. I’m particularly interested in Machine Learning 📊 and how it can be applied to real-world contexts. I also currently work as a vocational training teacher in Mechanical Manufacturing.
 
 ## 👋 Kaixo, Aritz Olabarriaga naiz
 
-[42 Network](https://www.42urduliz.com/)-en programatzaile moduan prestatzen ari naiz, C eta C++-en sistema eta software garapenean, algoritmikan eta datu-egituretan arreta jarrita. Horrez gain, Python-en ezagutza dut, datuen analisirako erabileran aplikatua eta Ingeniaritza mekanikoan nahiz matematikan oinarritutako ezagutza akademikoa dut, horrek arazoak ikuspegi praktiko eta analitiko batetik lantzeko aukera ematen didalarik. Bereziki interesatzen zait Machine Learning-a eta nola aplikatu daitekeen benetako testuinguruetan. Gaur egun Lanbide Heziketako irakaslea naiz Fabrikazio Mekanikoan.
+[42 Network](https://www.42urduliz.com/)-en programatzaile moduan prestatzen ari naiz, C eta C++-en sistema eta software garapenean, algoritmikan eta datu-egituretan arreta jarrita. Horrez gain, Python erabiltzen dut datuen analisirako eta Machine Learning-erako, eta MATLAB metodo numerikoetarako eta kalkulu zientifikorako. Ingeniaritza mekanikoan nahiz matematikan oinarritutako ezagutza akademikoa dut, horrek arazoak ikuspegi praktiko eta analitiko batetik lantzeko aukera ematen didalarik. Bereziki interesatzen zait Machine Learning-a eta nola aplikatu daitekeen benetako testuinguruetan. Gaur egun Lanbide Heziketako irakaslea naiz Fabrikazio Mekanikoan.
 
 ## 🧰 Technologies & Tools
 
@@ -39,11 +39,27 @@ I’m a programmer in training at [42 Network](https://www.42urduliz.com/) 💻,
 
 ## 📚 Featured projects
 
+### 💻 42 Network
+
 🔹 **[minishell](https://github.com/betsabeiglesias/Minishell) - Bash Replication project**
+
+🔹 **[webserv](https://github.com/betsabeiglesias/WebServ) - HTTP/1.1 web server in C++ (team project)**
 
 🔹 **[miniRT](https://github.com/aolabarr/miniRT) - RayTracing with C**
 
 🔹 **[Fractol](https://github.com/aolabarr/Fractol) - Fractal Visualitation**
+
+<!-- Cuando Transcendence sea público, descomentar:
+🔹 **[transcendence](https://github.com/imero-dev/transcendence)** - Full-stack web application (team project)
+-->
+
+### 🎓 Master's portfolio
+ 
+🔹 **[python-machine-learning](https://github.com/aolabarr/python-machine-learning)** - Python and Machine Learning exercises and projects (regression, classification, model evaluation)
+ 
+🔹 **[matlab-scientific-computing](https://github.com/aolabarr/matlab-scientific-computing)** - Numerical methods, PDEs, optimization, Simulink models and Monte Carlo simulation in MATLAB
+
+🔹 **[tfm-secom-fault-detection](https://github.com/aolabarr/tfm-secom-fault-detection)** - Master's thesis: fault detection in semiconductor manufacturing with One-Class SVM and Kernel PCA (team project)
 
 
 ## 📫 Contact
